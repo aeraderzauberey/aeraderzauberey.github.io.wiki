@@ -1,5 +1,10 @@
 Diese Seite listet Hintergründe, Abwägungen und Begründungen zum Design der Regeln.
 
+Kampf
+=====
+
+* Es gibt absichtlich keinerlei Regeln für Bewegung. Fragen wie "Wieviel Bewegung ist noch eine freie Aktion?" oder "Welche Bewegungsweite hat man normal/rennend/etc.?" würde ziemlich ausgefeilte Regeln erfordern (z.B. wie das eher taktisch geprägte D&D). Statt hier einen faulen Kompromiss zu gehen, verzichte ich lieber vollständig auf jegliche Bewegungsregeln.
+
 Spüren
 ======
 > keinerlei wahrnehmbare Verbindung zwischen einem Zauberndem und seinem Zauber
