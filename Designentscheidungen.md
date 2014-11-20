@@ -3,7 +3,17 @@ Diese Seite listet Hintergründe, Abwägungen und Begründungen zum Design der R
 Kampf
 =====
 
-* Es gibt absichtlich keinerlei Regeln für Bewegung. Fragen wie "Wieviel Bewegung ist noch eine freie Aktion?" oder "Welche Bewegungsweite hat man normal/rennend/etc.?" würde ziemlich ausgefeilte Regeln erfordern (z.B. wie das eher taktisch geprägte D&D). Statt hier einen faulen Kompromiss zu gehen, verzichte ich lieber vollständig auf jegliche Bewegungsregeln.
+Bewegungsregeln
+---------------
+Es gibt absichtlich keinerlei Regeln für Bewegung. Fragen wie "Wieviel Bewegung ist noch eine freie Aktion?" oder "Welche Bewegungsweite hat man normal/rennend/etc.?" würde ziemlich ausgefeilte Regeln erfordern (z.B. wie das eher taktisch geprägte D&D). Statt hier einen faulen Kompromiss zu gehen, verzichte ich lieber vollständig auf jegliche Bewegungsregeln.
+
+Grundschaden vs RS
+------------------
+> Der Schaden, den eine Waffe nach Abzug des Rüstungsschutzes anrichten kann, ist auf den doppelten Grundschaden begrenzt.
+
+Begründung: Selbst bei einem fähigen Angreifer mit vielen Angriffserfolgen und einem wehrlosen Opfer bleibt ein Dolch eben ein Dolch.
+
+Folge: Der Bonusschaden, der über den Grundschaden hinausgeht, hilft also dem Angreifer beim Umgehen der Rüstung.
 
 Spüren
 ======
