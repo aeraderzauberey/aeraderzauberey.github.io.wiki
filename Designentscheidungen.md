@@ -15,6 +15,10 @@ Begründung: Selbst bei einem fähigen Angreifer mit vielen Angriffserfolgen und
 
 Folge: Der Bonusschaden, der über den Grundschaden hinausgeht, hilft also dem Angreifer beim Umgehen der Rüstung.
 
+Mit falscher Hand kämpfen
+-------------------------
+Anders als die vorige Fertigkeit "Beidhändigkeit" beinhaltet die Fertigkeit "Beidhändiger Kampf" absichtlich keine Regeln für das Verwenden der falschen Hand statt der normalen Waffenhand. Eine Regelmechanik für diesen eher ungewöhnlichen Fall sprengt den Rahmen, entsprechende Würfelabzüge sind schlichtweg SL-Entscheid.
+
 Spüren
 ======
 > keinerlei wahrnehmbare Verbindung zwischen einem Zauberndem und seinem Zauber
