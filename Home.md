@@ -1,1 +1,2 @@
-- Magiefertigkeiten
+- [[Notizen]]
+- [[Designentscheidungen]]
