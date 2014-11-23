@@ -19,6 +19,13 @@ Mit falscher Hand kämpfen
 -------------------------
 Anders als die vorige Fertigkeit "Beidhändigkeit" beinhaltet die Fertigkeit "Beidhändiger Kampf" absichtlich keine Regeln für das Verwenden der falschen Hand statt der normalen Waffenhand. Eine Regelmechanik für diesen eher ungewöhnlichen Fall sprengt den Rahmen, entsprechende Würfelabzüge sind schlichtweg SL-Entscheid.
 
+Kraftmanipulation
+=================
+Gemeinsam zaubern
+-----------------
+* Scheitert der Unterstützer, muss Hauptzauberer die komplette Kraftmenge allein aufbringen
+  * Weniger geht nicht, denn die Zaubermatrix ist ja auf eine bestimmte Kraftmenge ausgelegt. Das folgt aus der Tatsache, dass die Kraftmenge eine durch Spüren aus der Matrix auslesbare Information ist.
+
 Spüren
 ======
 > keinerlei wahrnehmbare Verbindung zwischen einem Zauberndem und seinem Zauber
