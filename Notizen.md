@@ -82,3 +82,67 @@ Dabei kann der MW natürlich nicht niedriger sein als er
           nach dem Standardschema ist. Diese Regel kann übrigens auch als
           Orientierung dienen, wenn man jemanden festhalten will: Gewicht der
           Person bezahlen, MW = KK + 1.
+
+Telepathie
+==========
+* Als Suche werden alle Effekte
+              bezeichnet, bei denen der Zaubernde aktiv den Geist des Ziels
+              nach den gewünschten Informationen durchsucht, insbesondere
+              Erinnerungen.
+  * Man muss also nach bestimmten Dingen
+              suchen und kann nicht einfach einen Film des gesamten
+              durchsuchten Zeitraums ablaufen lassen.
+
+* Computer-Analogie:
+  * Ebenen
+    * Erinnerungen sind einzelne Dateien eines
+        digitalen Tagebuchs,
+    * Gedanken sind das RAM bzw. der Bildschirminhalt,
+    * Wesenszüge ist das Betriebssystem bzw. dessen Konfiguration.
+  * Geistmanipulation injiziert fremden Programmcode, der z.B. die
+        Hardware (Körper) anders steuert. Der Zaubernde kann nicht direkt
+        unter Umgehung des Geists den Körper des Ziels
+        fernsteuern.
+
+* Krafteinsatz
+  * Erinnerungen der letzten zwei Jahre durchsuchen = 5KP
+    * Skala basiert auf 10 Jahren = 6 KP und einem 5er-Multiplikator bis runter auf 1 Tag = 1 KP
+
+* Zauberdauer
+  * Unterscheiden in Kommunikation (einseitig),
+          Kommunikation (beidseitig) sowie Beobachtung und
+          Suche.
+  * Alte Regelung: Das Herstellen einer beidseitigen Verbindung ist
+          immer ein langwieriger Zauber: während der Zauberdauer muss der
+          Zaubernde das Ziel lokalisieren, was je nach Größe des in Frage
+          kommenden Gebiets von einigen Minuten (ein Quadratkilometer) bis hin
+          zu einer Stunde (ganzes Land von 20.000 km²) dauern
+          kann.
+
+* Rettungswurf
+  * Bemerkt das
+          Opfer den Zauber? Bei einem gelungenen Rettungswurf mit Sicherheit,
+          vielleicht aber auch bei einem nur knapp misslungenen a la „ein
+          Erfolg zuwenig”?
+
+Teleportation
+=============
+* Ist es auch möglich, gänzlich neue Sphären zu erschaffen, oder auch einen Raum innen „auszudehnen”?
+* Wenn innerhalb einer Sphäre ein Tor größere Distanzen hinbekommt als ein Teleport, sollte dann nicht auch das Erreichen einer anderen Sphäre bei einem Tor billiger sein?
+
+Tote & Unbelebte Materie
+========================
+* Mindestwurf
+  * W20-Schwierigkeitsregelung: Eine vorhandene Stoffeigenschaft leicht zu verändern entspricht z.B. einer Schwierigkeit von 7.
+  * Je geringer die Verwandtschaft
+              von Ausgangs- und Zielstoff, desto höher ist die Schwierigkeit.
+              Eine grobe Richtschnur kann hier das moderne Periodensystem der
+              Elemente bilden (z.B. Nähe von Blei und Gold), aber auch
+              „unwissenschaftlichere“ Vorstellungen der Spielwelt („Alkohol
+              und Wasser sind fast dasselbe“).
+* Reichweite
+  * Alte Reichweitenkategorie: B
+
+Zeitmanipulation
+================
+* Möglicher Effekt: Vision/Vorahnung (für kreative SLs)
