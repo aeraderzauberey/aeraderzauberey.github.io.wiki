@@ -57,3 +57,23 @@ Telekinese
   * Die alte Skala erschien für Geschwindigkeit zu
           heftig, da man durch 1KP von 1m/s (Schritt) auf 25m/s (90km/h)
           erhöhte.
+
+Telepathie
+==========
+* Die Effektkategorie "Kommunikation" ist nicht auf Sichtkontakt angewiesen, "Suche" jedoch sehr wohl.
+  * Schränkt man Kommunikation auf Sicht ein, entfällt ein wichtiges Feature. Umgekehrt wäre das Durchsuchen der Erinnerungen eines mehrere Kilometer entfernten Ziels zu extrem.
+
+Teleportation
+=============
+* Statt Anzahl der Ziele nur Gesamtgewicht
+  * Würde man Anzahl der Ziele heranziehen, ergäbe sich die Frage, was genau "ein Ziel" eigentlich ist. Neben dem Beispiel "ein Haufen Sand" (eigentlich viele Einzelobjekte) ist die Abgrenzung bei Personen besonders interessant:
+    * Person ohne ihre Kleidung
+    * Person mit ihrer Kleidung
+    * Person mit Kleidung und Rucksack
+    * Zwei Personen, die sich berühren (z.B. an den Händen halten oder beim Ringen)
+  * Das Gesamtgewicht umgeht diese Problematik vollständig. Es lässt sich leicht schätzen und der Fehler "oh nein, mein Rucksack!" könnte höchstens bei einem sehr, sehr schweren Rucksack oder in der Variante "oh nein, mein Pferd!" auftreten.
+* Distanz des Zaubernden zum zu teleportierenden Objekt ist unerheblich
+  * Diese Distanz wäre auch im Vergleich zu der typischen Distanz zwischen
+              Ziel und Bestimmungsort recht lächerlich und daher nicht
+              angemessen in KP repräsentierbar.
+  * Aus dem gleichen Grund wird vom Regelwerk auch nicht unterschieden, ob sich zwei zu teleportierende Personen an den Händen halten oder einige Meter auseinanderstehen.
