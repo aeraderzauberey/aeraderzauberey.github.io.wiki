@@ -1,5 +1,7 @@
 Diese Seite listet Hintergründe, Abwägungen und Begründungen zum Design der Regeln.
 
+[[_TOC_]]
+
 Kampf
 =====
 
