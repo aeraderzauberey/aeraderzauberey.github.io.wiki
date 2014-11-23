@@ -4,6 +4,14 @@ Geistmanipulation
 =================
 * Emotionsbeispiele: Furcht/Angst/Panik, Wut, Rache/Hass, Begierde/Liebe, Abscheu/Ekel, Trauer, Freude/Glück, Amusement, Hoffnung, Hoffnungslosigkeit, Mut/Furchtlosigkeit, Gleichgültigkeit, Lustlosigkeit/Antriebslosigkeit, Mitgefühl
 
+Kraftmanipulation
+=================
+Gemeinsam zaubern
+-----------------
+* Funktionsweise
+  * Der Hauptzauberer formt die Zaubermatrix. Außerdem zwingt er unter Anstrengung Kraft hinein (am Zielort, nicht bei oder durch sich). Der Unterstützer tut das gleiche. Er kann das aber nicht beliebig tun, denn zum einen ist die Matrix auf eine gewisse Kraftmenge ausgelegt und zum anderen muss der Hauptzauberer auf die Hilfe vorbereitet sein.
+  * Hilft der Unterstützer auch bei der Zauberprobe, arbeitet er mit an (einer anderen Ecke) der Zaubermatrix.
+
 Lebewesen
 =========
 * Effekte, welche eindeutig Tiere oder Pflanzen betreffen, fehlen hier völlig!
