@@ -1,5 +1,11 @@
 Diese Seite enthält Überlegungen, offene Fragen, Ideen und anderes Material, das bei Aus- und Überarbeitungen des entsprechenden Abschnitts hilfreich sein könnte.
 
+Tier
+====
+* Enthält "Tier" auch die Beeinflussung eines tierischen Bewusstseins oder ist "Geist" sowohl für menschliches als auch tierisches Bewusstsein geeignet?
+
+----
+
 Geistmanipulation
 =================
 * Emotionsbeispiele: Furcht/Angst/Panik, Wut, Rache/Hass, Begierde/Liebe, Abscheu/Ekel, Trauer, Freude/Glück, Amusement, Hoffnung, Hoffnungslosigkeit, Mut/Furchtlosigkeit, Gleichgültigkeit, Lustlosigkeit/Antriebslosigkeit, Mitgefühl
