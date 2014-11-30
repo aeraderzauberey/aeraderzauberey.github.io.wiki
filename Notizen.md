@@ -4,6 +4,10 @@ Tier
 ====
 * Enthält "Tier" auch die Beeinflussung eines tierischen Bewusstseins oder ist "Geist" sowohl für menschliches als auch tierisches Bewusstsein geeignet?
 
+Luft
+====
+* Enthält "Luft" alle Wetterphänomene oder ordnen wir z.B. Erzeugung von Regen "Wasser" zu? Eine pauschale Zuordnung wäre griffiger und durchaus stimmig (wenn auch unwissenschaftlich), und würde Luft etwas aufwerten.
+
 ----
 
 Geistmanipulation
