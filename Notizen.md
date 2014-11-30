@@ -8,6 +8,10 @@ Luft
 ====
 * Enthält "Luft" alle Wetterphänomene oder ordnen wir z.B. Erzeugung von Regen "Wasser" zu? Eine pauschale Zuordnung wäre griffiger und durchaus stimmig (wenn auch unwissenschaftlich), und würde Luft etwas aufwerten.
 
+Kraft
+=====
+* Beeinflussung von Dämonen, Engel etc. passt gut zu "Kraft". Betrachten wir Elementare auch als solche übernatürlichen Wesen oder eher als sich bewegende Gegenstände?
+
 ----
 
 Geistmanipulation
