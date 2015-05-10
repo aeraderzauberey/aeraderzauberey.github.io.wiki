@@ -19,6 +19,15 @@ Mit falscher Hand kämpfen
 -------------------------
 Anders als die vorige Fertigkeit "Beidhändigkeit" beinhaltet die Fertigkeit "Beidhändiger Kampf" absichtlich keine Regeln für das Verwenden der falschen Hand statt der normalen Waffenhand. Eine Regelmechanik für diesen eher ungewöhnlichen Fall sprengt den Rahmen, entsprechende Würfelabzüge sind schlichtweg SL-Entscheid.
 
+Reaktionsmalus
+--------------
+Reaktionsmalus += MIN(Reaktionserfolge, Angriffserfolge)
+
+Beispiel für beide Fälle:
+
+- man tänzelt nicht mehr als nötig  herum (reaktionserfolge > angriffserfolge)
+- schafft man nicht komplett auszuweichen, steigt der malus auch wenig (angriffserfolge > reaktionserfolge)
+
 Kraftmanipulation
 =================
 Gemeinsam zaubern
