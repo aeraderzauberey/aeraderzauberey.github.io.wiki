@@ -49,12 +49,6 @@ Ein solcher „Faden” hätte für das Spiel unangenehme Nebeneffekte, zum Beis
 Telekinese
 ==========
 
-* Es muss übrigens nicht die „passende”
-        Magiefertigkeit, also z.B. „Lebewesen“ bei Personen, hinzugenomen
-        werden. Grund: Es ist nicht einzusehen, warum simple Bewegung etwas
-        mit der Art des Gegenstands zu tun haben soll. Außerdem würde das die
-        Telekinese zu sehr degradieren.
-
 * Es soll möglich sein...
   * ein gestürztes 600kg-Pferd von einem Kameraden herunterzuheben => MW 1, aber kraftaufwändig.
   * drei Kameraden die Klippe hinaufzubewegen =&gt; MW 4 (Geschwindigkeit, Lenken, zwei Zusatzziele), 5 KP
