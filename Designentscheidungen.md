@@ -28,12 +28,14 @@ Beispiel für beide Fälle:
 - man tänzelt nicht mehr als nötig  herum (reaktionserfolge > angriffserfolge)
 - schafft man nicht komplett auszuweichen, steigt der malus auch wenig (angriffserfolge > reaktionserfolge)
 
-Kraftmanipulation
-=================
-Gemeinsam zaubern
------------------
-* Scheitert der Unterstützer, muss Hauptzauberer die komplette Kraftmenge allein aufbringen
-  * Weniger geht nicht, denn die Zaubermatrix ist ja auf eine bestimmte Kraftmenge ausgelegt. Das folgt aus der Tatsache, dass die Kraftmenge eine durch Spüren aus der Matrix auslesbare Information ist.
+Kooperieren
+===========
+Kraft bereitstellen
+-------------------
+* Wird durch das Scheitern eines Unterstützers weniger Kraft bereitgestellt als geplant, muss der Zaubernde die Differenz aufbringen. „Spontan weniger Kraft reinstecken” geht nicht.
+  * Gründe:
+    * Die Zaubermatrix ist ja auf eine bestimmte Kraftmenge ausgelegt. Das folgt aus der Tatsache, dass die Kraftmenge eine durch Spüren aus der Matrix auslesbare Information ist.
+    * Ein gewisses (wenn auch kleines) Risiko für den Zaubernden ist gewünscht, sonst könnte man ja bei jedem Ritual jeden noch so dummen Anfänger einspannen ohne dass etwas schief gehen könnte.
 
 Spüren
 ======
