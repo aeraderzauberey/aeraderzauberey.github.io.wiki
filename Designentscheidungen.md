@@ -61,9 +61,9 @@ Telekinese
 
 * Es soll möglich sein...
   * ein gestürztes 600kg-Pferd von einem Kameraden herunterzuheben => MW 1, aber kraftaufwändig.
-  * drei Kameraden die Klippe hinaufzubewegen =&gt; MW 4 (Geschwindigkeit, Lenken, zwei Zusatzziele), 5 KP
+  * drei Kameraden die Klippe hinaufzubewegen =&gt; MW 3 (Bewegung, zwei Zusatzziele), 5 KP
   * einen auf mich zufliegenden Pfeil abzulenken =&gt; MW 1, nicht kraftaufwändig.
-  * einen Pfeil ohne Bogen abzuschießen und zu lenken =&gt; MW 2, 5-6 KP
+  * einen Pfeil ohne Bogen abzuschießen und im Flug zu lenken =&gt; MW 1, 5-6 KP
 
 * Mindestwurf
   * Die aktuelle Geschwindigkeit wäre eigentlich
@@ -71,7 +71,7 @@ Telekinese
               Abbremsen von Pfeilen auf das präzise Timing an. Eine
               entsprechende Regel wäre allerdings ziemlich kompliziert,
               insbesondere weil erzählerisch nicht automatisch klar ist, wie
-              schnell ein Objekt denn jetzt genau ist.
+              schnell ein Objekt denn jetzt genau ist. Eventuell wäre es aber sinnvoll, für das Ergreifen von (z.B. fallenden oder abgeschossenen) Zielen einen MW-Aufschlag (Basiseffekt) zu definieren.
 
 * Krafteinsatz
   * Die alte Skala erschien für Geschwindigkeit zu
