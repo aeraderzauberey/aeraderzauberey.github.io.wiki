@@ -33,9 +33,7 @@ Mehrere Zaubernde
 -----------------
 In der Regelsession war die Idee zunächst, dass entweder beide Zaubernde „Kraft” hinzunehmen damit beide Kraft beisteuern können oder einer der beiden (A) sich darauf beschränkt, Bonuswürfel für den anderen (B) zu erzeugen. Dann hätte B den Bereich Kraft nicht benötigt, denn es ist quasi exklusiv sein Zauber, in den er ohne weiteres Kraft stecken kann. Und A hätte Kraft auch nicht gebraucht, da er ja nur Bonuswürfel erzeugt. Ein Unterstützer könnte dann Kraft nur für B bereitstellen, aber durchaus Bonuswürfel für A erzeugen.
 
-Beim Aufschreiben der Regeln entschied ich mich das ganze zu vereinfachen, damit es nicht zwei unterschiedliche Arten von Zaubernden gibt und die Unterstützerregeln nicht so kompliziert werden. Der Nachteil ist dass die Anforderungen an die Zaubernden mit Kooperieren, Versetzen und Kraft deutlich höher sind, wiegt aber den Vorteil der griffigeren Regeln nicht auf.
-
-Das Beispiel von Penn & Teller auf dem Whiteboard ist übrigens insofern suboptimal, da Versetzen eine für den Zauber benötigte Technik ist. Dadurch ist nicht offensichtlich, dass die Zaubernden die Technik Versetzen selbst dann benötigen, wenn ganz andere Zauber gewirkt werden.
+Beim Aufschreiben der Regeln entschied ich mich das ganze zu vereinfachen, damit es nicht zwei unterschiedliche Arten von Zaubernden gibt und die Unterstützerregeln nicht so kompliziert werden. Der Nachteil ist dass die Anforderungen an die Zaubernden mit Kooperieren und Kraft deutlich höher sind, wiegt aber den Vorteil der griffigeren Regeln nicht auf.
 
 Spüren
 ======
